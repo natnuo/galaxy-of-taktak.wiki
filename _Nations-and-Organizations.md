@@ -1,1 +1,0 @@
-A non-biased list of declared nations and organizations with moderate legitimacy, as determined by The Sponsors.
